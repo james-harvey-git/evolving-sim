@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/jamesharvey/Personal Code Projects/evolving-sim4.3.8/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/opt/libomp/include -I/opt/homebrew/include/SDL2 -I/opt/homebrew/include -O3 -DNDEBUG -std=gnu++20 -arch arm64 -Xpreprocessor -fopenmp -o CMakeFiles/evolving_sim.dir/src/simulation.cpp.o -c \"/Users/jamesharvey/Personal Code Projects/evolving-sim4.3.8/src/simulation.cpp\"",
+  "file": "/Users/jamesharvey/Personal Code Projects/evolving-sim4.3.8/src/simulation.cpp",
+  "output": "CMakeFiles/evolving_sim.dir/src/simulation.cpp.o"
+}
+]
